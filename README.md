@@ -29,8 +29,8 @@ Esta primera versión corresponde a un **MVP (Minimum Viable Product)**, es deci
 
 ## 🛠️ Tecnologías utilizadas
 
-- HTML5
-- CSS3
+- HTML
+- CSS
 - JavaScript 
 - LocalStorage
 
@@ -54,6 +54,13 @@ ABP-M3
 │
 └── README.md
 ```
+## 📸 Vista previa
+
+## 📸 Vista previa
+
+![Pantalla principal de Lectoria](./assets/img/img1.png)
+
+![Pantalla principal de Lectoria](./assets/img/img2.png)
 
 ---
 
