@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lectoria | Seguimiento del Desarrollo Lector</title>
+
+    <script defer src="./assets/js/ejercicio1.js"></script>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Lectoria</h1>
+
+        <p>
+            Seguimiento del desarrollo lector infantil
+        </p>
+
+    </header>
+
+    <main class="contenedor">
+
+
+        <!-- REGISTRO  -->
+
+        <section class="card">
+
+            <h2>Registrar </h2>
+
+            <form id="formNino">
+
+                <input type="text" id="nombre" placeholder="Nombre del niño o niña" required>
+
+                <input type="number" id="edad" placeholder="Edad" required>
+
+                <input type="text" id="curso" placeholder="Curso" required>
+
+                <input type="text" id="diagnostico" placeholder="Diagnóstico">
+
+                <input type="text" id="apoderado" placeholder="Apoderado">
+
+                <button  type="submit">Guardar</button>
+
+            </form>
+
+        </section>
+
+        
+        <!-- REGISTRO SESION -->
+
+        <section class="card">
+
+            <h2>Registrar Sesión</h2>
+
+            <form id="formSesion">
+
+                <select id="listaNinos">
+
+                    <option value="">Nombre</option>
+
+                </select>
+
+                <input type="date" id="fecha">
+
+                <input type="time" id="hora">
+
+                <input type="text" id="actividad" placeholder="Actividad realizada">
+
+                <input type="number" id="palabras" placeholder="Palabras leídas">
+
+                <input type="number" id="errores" placeholder="Errores">
+
+                <textarea id="observacion" placeholder="Observaciones">
+</textarea>
+
+                <button type="submit">Guardar Sesión</button>
+
+            </form>
+
+        </section>
+
+        <!-- TABLA -->
+
+        <section class="card">
+
+            <h2>Historial</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Nombre</th>
+
+                        <th>Fecha</th>
+
+                        <th>Actividad</th>
+
+                        <th>Palabras</th>
+
+                        <th>Errores</th>
+
+                        <th>Acción</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="tablaHistorial">
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <!-- ESTADISTICAS -->
+
+        <section class="card">
+
+            <h2>Estadísticas</h2>
+
+            <div class="estadisticas">
+
+                <p>Total niños y niñas registrados:
+                    <span id="totalNinos">0</span>
+                </p>
+
+                <p>Total sesiones:
+                    <span id="totalSesiones">0</span>
+                </p>
+
+                <p>Promedio palabras:
+                    <span id="promedioPalabras">0</span>
+                </p>
+
+                <p>Promedio errores:
+                    <span id="promedioErrores">0</span>
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
