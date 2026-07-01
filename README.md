@@ -2,7 +2,7 @@
 
 ## Seguimiento del desarrollo lector infantil
 
-**Lectoria** es un prototipo de aplicación web desarrollado como proyecto ABP para el módulo de Desarrollo Web.
+**Lectoria** es un prototipo de aplicación web desarrollado como proyecto ABP.
 
 Su objetivo es apoyar el seguimiento del progreso lector de niños y niñas mediante el registro de sesiones de lectura, permitiendo visualizar su evolución de una manera sencilla y organizada.
 
