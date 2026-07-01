@@ -56,8 +56,6 @@ ABP-M3
 ```
 ## 📸 Vista previa
 
-## 📸 Vista previa
-
 ![Pantalla principal de Lectoria](./assets/img/img1.png)
 
 ![Pantalla principal de Lectoria](./assets/img/img2.png)
